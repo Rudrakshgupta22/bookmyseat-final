@@ -1,3 +1,4 @@
+refer code -: 9TDEX3
 # Django BookMyShow Clone
 
 A simple Django-based clone of a movie booking app with user authentication, movie listings, theater selection, and seat booking.
